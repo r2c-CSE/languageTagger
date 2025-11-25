@@ -9,7 +9,7 @@ Utility for Semgrep deployments that infers the languages used by each project (
 
 ### Setup
 ```bash
-cd /Users/chris.morris/Documents/GitHub/languageTagger
+cd /Users/Documents/GitHub/languageTagger
 python3 -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip requests
